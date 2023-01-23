@@ -5,8 +5,8 @@ Na Windows 10 stačí stáhnout [rtpMIDI](https://www.tobias-erichsen.de/softwar
 
 ### Nastavení rtpMIDI
 Po spuštění rtpMIDI přidáme novou session kliknutím na "+".
-![rtpMidi_main](img/rtpmidi_main.png)
+![rtpMidi_main](../../blob/master/img/rtpmidi_main.png)
 Nesmíme také ji aktivovat:
-![rtpMidi_session](img/rtpmidi_session.png)
+![rtpMidi_session](../../blob/master/img/rtpmidi_session.png)
 Nakonec přidáme do directory naše D1_mini kliknutím na "+" a v okně co se nám otevře vyplníme název, IP adresu a port (defaultně 5004).
-![rtpMidi_remotepeer](img/rtpmidi_remotepeer.png)
+![rtpMidi_remotepeer](../../blob/master/img/rtpmidi_remotepeer.png)
