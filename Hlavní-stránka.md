@@ -1,1 +1,0 @@
-Vítej na wiki,
